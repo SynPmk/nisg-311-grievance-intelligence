@@ -1,4 +1,4 @@
-# NISG 311 Grievance Intelligence
+# Grievance Intelligence
 
 A reproducible AI/ML portfolio project that routes a citizen-service grievance to the
 most likely responsible agency. It uses text classification, a held-out test set,
@@ -117,7 +117,6 @@ The baseline and model metrics must be evaluated together. The real-data model m
 have strong performance for frequent service categories and weaker performance for
 sparse or ambiguous classes.
 
-## Resume bullets
 
 - Built a reproducible citizen-grievance routing pipeline using NYC Open Data,
   bounded acquisition, data provenance, TF-IDF features, and Logistic Regression.
@@ -127,7 +126,6 @@ sparse or ambiguous classes.
   artifacts, tests, setup instructions, privacy controls, and transparent fallback
   behavior.
 
-## Interview talking points
 
 1. **What is the modeling target?** Agency routing based on complaint text.
 2. **Why this baseline?** It exposes whether the learned model beats a trivial
