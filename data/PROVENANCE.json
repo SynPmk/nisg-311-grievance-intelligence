@@ -1,0 +1,17 @@
+{
+  "source": "NYC Open Data",
+  "dataset_name": "311 Service Requests from 2020 to Present",
+  "dataset_id": "erm2-nwe9",
+  "official_resource": "https://data.cityofnewyork.us/resource/erm2-nwe9.csv",
+  "download_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.csv?%24limit=8000&%24order=created_date+DESC&%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cborough%2Cstatus",
+  "record_limit_requested": 8000,
+  "raw_records": 8000,
+  "clean_records": 7992,
+  "target_classes": 12,
+  "processed_sha256": "db156b79376b4f0e247c253ff0ea3285479931346c698f5b1d635f00fa7ff543",
+  "location_columns_removed": true,
+  "data_is_synthetic": false,
+  "license": "NYC Open Data Terms of Use",
+  "license_url": "https://opendata.cityofnewyork.us/overview/#terms",
+  "privacy": "Only non-personal service-request fields were retained."
+}

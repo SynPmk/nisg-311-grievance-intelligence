@@ -1,0 +1,251 @@
+unique_key,created_date,closed_date,agency,agency_name,complaint_type,descriptor,borough,status,text
+71418125,2026-12-10 02:06:12+00:00,,DEP,Department of Environmental Protection,Noise,Construction Equipment,MANHATTAN,In Progress,Noise Construction Equipment
+71424425,2026-12-10 02:05:26+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BROOKLYN,In Progress,Noise - Residential Banging/Pounding
+71425068,2026-12-10 02:05:16+00:00,,DSNY,Department of Sanitation,Litter Basket Complaint,Overflowing,QUEENS,In Progress,Litter Basket Complaint Overflowing
+71414324,2026-12-10 02:05:14+00:00,,DHS,Department of Homeless Services,Encampment,,BROOKLYN,In Progress,Encampment
+71418397,2026-12-10 02:04:59+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BROOKLYN,In Progress,Noise - Residential Banging/Pounding
+71421628,2026-12-10 02:04:29+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,BRONX,In Progress,Noise - Residential Loud Music/Party
+71423453,2026-12-10 02:03:52+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,MANHATTAN,In Progress,Noise - Residential Loud Music/Party
+71424759,2026-12-10 02:03:45+00:00,,DOHMH,Department of Health and Mental Hygiene,Rodent,Rat Sighting,MANHATTAN,In Progress,Rodent Rat Sighting
+71418766,2026-12-10 02:02:29+00:00,,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,MANHATTAN,In Progress,Noise - Street/Sidewalk Loud Music/Party
+71418718,2026-12-10 02:02:11+00:00,2026-12-10 02:02:56+00:00,NYPD,New York City Police Department,Blocked Driveway,No Access,QUEENS,Closed,Blocked Driveway No Access
+71421891,2026-12-10 02:01:49+00:00,,DSNY,Department of Sanitation,Residential Disposal Complaint,Bin Not Used,QUEENS,In Progress,Residential Disposal Complaint Bin Not Used
+71422706,2026-12-10 02:01:06+00:00,,DEP,Department of Environmental Protection,Noise,Alarm,BRONX,In Progress,Noise Alarm
+71423933,2026-12-10 02:00:35+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BRONX,In Progress,Heat/Hot Water Entire Building
+71418392,2026-12-10 02:00:30+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,BROOKLYN,In Progress,Noise - Residential Loud Music/Party
+71423799,2026-12-10 01:57:51+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,QUEENS,In Progress,Heat/Hot Water Entire Building
+71419700,2026-12-10 01:57:49+00:00,,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,BROOKLYN,In Progress,Illegal Parking Posted Parking Sign Violation
+71416682,2026-12-10 01:57:38+00:00,,NYPD,New York City Police Department,Drinking,In Public,MANHATTAN,In Progress,Drinking In Public
+71418689,2026-12-10 01:57:26+00:00,,NYPD,New York City Police Department,Abandoned Vehicle,With License Plate,QUEENS,In Progress,Abandoned Vehicle With License Plate
+71417192,2026-12-10 01:57:04+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,QUEENS,In Progress,Illegal Parking Blocked Hydrant
+71413123,2026-12-10 01:57:02+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BROOKLYN,In Progress,Heat/Hot Water Entire Building
+71421116,2026-12-10 01:56:37+00:00,,DEP,Department of Environmental Protection,Noise,Lawn Care Equipment,BROOKLYN,In Progress,Noise Lawn Care Equipment
+71416647,2026-12-10 01:56:24+00:00,,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,BRONX,In Progress,Illegal Parking Double Parked Blocking Traffic
+71418488,2026-12-10 01:56:23+00:00,,DOT,Department of Transportation,Curb Condition,Defacement,BRONX,In Progress,Curb Condition Defacement
+71424857,2026-12-10 01:56:20+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,QUEENS,In Progress,Illegal Parking Blocked Hydrant
+71419713,2026-12-10 01:56:12+00:00,,NYPD,New York City Police Department,Blocked Driveway,No Access,BROOKLYN,In Progress,Blocked Driveway No Access
+71419812,2026-12-10 01:56:10+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BROOKLYN,In Progress,Noise - Residential Banging/Pounding
+71416612,2026-12-10 01:56:08+00:00,,DEP,Department of Environmental Protection,Noise,Air Conditioner/Ventilation,MANHATTAN,In Progress,Noise Air Conditioner/Ventilation
+71415301,2026-12-10 01:55:31+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,BROOKLYN,In Progress,Illegal Parking Blocked Hydrant
+71415299,2026-12-10 01:54:57+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Television,BROOKLYN,In Progress,Noise - Residential Loud Television
+71423362,2026-12-10 01:54:49+00:00,,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,QUEENS,In Progress,Illegal Parking Commercial Overnight Parking
+71419585,2026-12-10 01:54:22+00:00,2026-12-10 01:58:37+00:00,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,BRONX,Closed,Noise - Commercial Loud Music/Party
+71417053,2026-12-10 01:54:05+00:00,,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,BRONX,In Progress,Homeless Person Assistance Non-Chronic
+71425006,2026-12-10 01:53:47+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,MANHATTAN,In Progress,Noise - Residential Loud Music/Party
+71418834,2026-12-10 01:53:40+00:00,,DSNY,Department of Sanitation,Residential Disposal Complaint,Bin Not Used,QUEENS,In Progress,Residential Disposal Complaint Bin Not Used
+71417158,2026-12-10 01:53:17+00:00,,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,QUEENS,In Progress,Illegal Parking Commercial Overnight Parking
+71420158,2026-12-10 01:52:35+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,QUEENS,In Progress,Noise - Residential Loud Music/Party
+71423187,2026-12-10 01:52:13+00:00,,DHS,Department of Homeless Services,Homeless Person Assistance,Chronic,MANHATTAN,In Progress,Homeless Person Assistance Chronic
+71416883,2026-12-10 01:52:08+00:00,,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,BROOKLYN,In Progress,Noise - Commercial Loud Music/Party
+71423811,2026-12-10 01:51:48+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BRONX,In Progress,Heat/Hot Water Entire Building
+71421292,2026-12-10 01:51:27+00:00,,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,BROOKLYN,In Progress,Noise - Commercial Loud Music/Party
+71424086,2026-12-10 01:51:23+00:00,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,BROOKLYN,In Progress,Unsanitary Condition Pests
+71422578,2026-12-10 01:51:22+00:00,,HPD,Department of Housing Preservation and Development,Plumbing,Bathtub/Shower,BROOKLYN,In Progress,Plumbing Bathtub/Shower
+71422368,2026-12-10 01:51:22+00:00,,HPD,Department of Housing Preservation and Development,General,Ventilation System,BROOKLYN,In Progress,General Ventilation System
+71417809,2026-12-10 01:51:21+00:00,,HPD,Department of Housing Preservation and Development,General,Cabinet,BROOKLYN,In Progress,General Cabinet
+71416335,2026-12-10 01:51:20+00:00,,HPD,Department of Housing Preservation and Development,Door/Window,Window Frame,BROOKLYN,In Progress,Door/Window Window Frame
+71420835,2026-12-10 01:51:20+00:00,,HPD,Department of Housing Preservation and Development,Door/Window,Door Frame,BROOKLYN,In Progress,Door/Window Door Frame
+71417995,2026-12-10 01:51:19+00:00,,HPD,Department of Housing Preservation and Development,Plumbing,Radiator,BROOKLYN,In Progress,Plumbing Radiator
+71414826,2026-12-10 01:51:18+00:00,,HPD,Department of Housing Preservation and Development,Flooring/Stairs,Floor,BROOKLYN,In Progress,Flooring/Stairs Floor
+71423980,2026-12-10 01:51:14+00:00,,HPD,Department of Housing Preservation and Development,Electric,Outlet/Switch,BROOKLYN,In Progress,Electric Outlet/Switch
+71418126,2026-12-10 01:51:00+00:00,,DEP,Department of Environmental Protection,Noise,Construction,MANHATTAN,In Progress,Noise Construction
+71413176,2026-12-10 01:50:54+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,MANHATTAN,In Progress,Heat/Hot Water Apartment Only
+71423585,2026-12-10 01:50:43+00:00,2026-12-10 02:05:09+00:00,DSNY,Department of Sanitation,Vendor Enforcement,Food Vendor,BROOKLYN,Closed,Vendor Enforcement Food Vendor
+71423346,2026-12-10 01:50:22+00:00,,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,QUEENS,In Progress,Illegal Parking Parking Permit Improper Use
+71421409,2026-12-10 01:49:26+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,MANHATTAN,In Progress,Noise - Residential Banging/Pounding
+71422337,2026-12-10 01:48:56+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,QUEENS,In Progress,Heat/Hot Water Entire Building
+71422238,2026-12-10 01:48:51+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,MANHATTAN,In Progress,Heat/Hot Water Entire Building
+71416805,2026-12-10 01:48:05+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Television,BROOKLYN,In Progress,Noise - Residential Loud Television
+71413416,2026-12-10 01:48:01+00:00,,HPD,Department of Housing Preservation and Development,Plumbing,Toilet,MANHATTAN,In Progress,Plumbing Toilet
+71419163,2026-12-10 01:47:39+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,QUEENS,In Progress,Heat/Hot Water Apartment Only
+71418279,2026-12-10 01:46:00+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,BROOKLYN,In Progress,Noise - Residential Loud Music/Party
+71421233,2026-12-10 01:45:42+00:00,,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,BROOKLYN,In Progress,Illegal Parking Posted Parking Sign Violation
+71424812,2026-12-10 01:45:20+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,MANHATTAN,In Progress,Noise - Residential Banging/Pounding
+71424490,2026-12-10 01:45:15+00:00,2026-12-10 02:06:06+00:00,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,MANHATTAN,Closed,Noise - Commercial Loud Music/Party
+71418255,2026-12-10 01:44:37+00:00,,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,BROOKLYN,In Progress,Illegal Parking Posted Parking Sign Violation
+71418239,2026-12-10 01:44:24+00:00,2026-12-10 01:55:20+00:00,NYPD,New York City Police Department,Noise - Commercial,Banging/Pounding,MANHATTAN,Closed,Noise - Commercial Banging/Pounding
+71422810,2026-12-10 01:44:23+00:00,2026-12-10 02:02:50+00:00,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BRONX,Closed,Noise - Residential Banging/Pounding
+71423264,2026-12-10 01:43:56+00:00,2026-12-10 01:45:13+00:00,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,MANHATTAN,Closed,Noise - Residential Loud Music/Party
+71421743,2026-12-10 01:43:27+00:00,,NYPD,New York City Police Department,Blocked Driveway,Partial Access,QUEENS,In Progress,Blocked Driveway Partial Access
+71413769,2026-12-10 01:43:14+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BROOKLYN,In Progress,Noise - Residential Banging/Pounding
+71423301,2026-12-10 01:43:05+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,QUEENS,In Progress,Illegal Parking Blocked Hydrant
+71417250,2026-12-10 01:42:43+00:00,2026-12-10 02:02:49+00:00,NYPD,New York City Police Department,Blocked Driveway,No Access,QUEENS,Closed,Blocked Driveway No Access
+71415632,2026-12-10 01:42:04+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Talking,BRONX,In Progress,Noise - Residential Loud Talking
+71414099,2026-12-10 01:42:01+00:00,2026-12-10 01:45:12+00:00,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,MANHATTAN,Closed,Noise - Residential Loud Music/Party
+71421309,2026-12-10 01:41:39+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,BROOKLYN,In Progress,Illegal Parking Blocked Hydrant
+71421149,2026-12-10 01:41:14+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,BRONX,In Progress,Illegal Parking Blocked Hydrant
+71423305,2026-12-10 01:40:49+00:00,2026-12-10 01:52:18+00:00,NYPD,New York City Police Department,Noise - Residential,Loud Talking,QUEENS,Closed,Noise - Residential Loud Talking
+71418175,2026-12-10 01:40:05+00:00,2026-12-10 01:58:21+00:00,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,BRONX,Closed,Illegal Parking Blocked Hydrant
+71421148,2026-12-10 01:40:00+00:00,,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,BRONX,In Progress,Illegal Parking Double Parked Blocking Traffic
+71420066,2026-12-10 01:39:51+00:00,2026-12-10 01:42:07+00:00,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,MANHATTAN,Closed,Noise - Residential Banging/Pounding
+71422761,2026-12-10 01:38:54+00:00,,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,BRONX,In Progress,Illegal Parking Double Parked Blocking Traffic
+71419723,2026-12-10 01:38:47+00:00,,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,BROOKLYN,In Progress,Noise - Commercial Loud Music/Party
+71416648,2026-12-10 01:38:44+00:00,,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,BRONX,In Progress,Illegal Parking Commercial Overnight Parking
+71413623,2026-12-10 01:38:17+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,BRONX,In Progress,Illegal Parking Blocked Hydrant
+71415675,2026-12-10 01:38:12+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,QUEENS,In Progress,Illegal Parking Blocked Hydrant
+71422852,2026-12-10 01:37:56+00:00,2026-12-10 01:59:16+00:00,NYPD,New York City Police Department,Noise - Commercial,Banging/Pounding,BROOKLYN,Closed,Noise - Commercial Banging/Pounding
+71416698,2026-12-10 01:37:34+00:00,2026-12-10 01:45:12+00:00,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BRONX,Closed,Noise - Residential Banging/Pounding
+71417376,2026-12-10 01:36:58+00:00,,DSNY,Department of Sanitation,Dirty Condition,Trash,QUEENS,In Progress,Dirty Condition Trash
+71418257,2026-12-10 01:36:53+00:00,,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,BROOKLYN,In Progress,Illegal Parking Commercial Overnight Parking
+71413112,2026-12-10 01:36:52+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BROOKLYN,In Progress,Heat/Hot Water Entire Building
+71416302,2026-12-10 01:36:41+00:00,,HPD,Department of Housing Preservation and Development,General,Signage Missing,QUEENS,In Progress,General Signage Missing
+71417656,2026-12-10 01:36:35+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,QUEENS,In Progress,Heat/Hot Water Entire Building
+71415160,2026-12-10 01:36:15+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BRONX,In Progress,Noise - Residential Banging/Pounding
+71419760,2026-12-10 01:35:42+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,BROOKLYN,In Progress,Illegal Parking Blocked Hydrant
+71420249,2026-12-10 01:35:29+00:00,,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,MANHATTAN,In Progress,Noise - Commercial Loud Music/Party
+71414082,2026-12-10 01:35:17+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BROOKLYN,In Progress,Noise - Residential Banging/Pounding
+71417131,2026-12-10 01:34:50+00:00,2026-12-10 01:55:25+00:00,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,MANHATTAN,Closed,Illegal Parking Commercial Overnight Parking
+71425017,2026-12-10 01:34:02+00:00,,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,MANHATTAN,In Progress,Illegal Parking Double Parked Blocking Traffic
+71413609,2026-12-10 01:33:41+00:00,2026-12-10 01:45:27+00:00,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,BRONX,Closed,Illegal Parking Blocked Hydrant
+71419646,2026-12-10 01:32:53+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BROOKLYN,In Progress,Noise - Residential Banging/Pounding
+71425005,2026-12-10 01:32:49+00:00,,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,MANHATTAN,In Progress,Noise - Street/Sidewalk Loud Music/Party
+71418832,2026-12-10 01:32:29+00:00,,DHS,Department of Homeless Services,Encampment,,BRONX,In Progress,Encampment
+71420576,2026-12-10 01:32:24+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BRONX,In Progress,Heat/Hot Water Entire Building
+71414656,2026-12-10 01:31:56+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BRONX,In Progress,Heat/Hot Water Entire Building
+71422759,2026-12-10 01:31:56+00:00,2026-12-10 01:52:19+00:00,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,BRONX,Closed,Illegal Parking Blocked Hydrant
+71414087,2026-12-10 01:31:54+00:00,2026-12-10 02:02:53+00:00,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,MANHATTAN,Closed,Noise - Residential Banging/Pounding
+71418543,2026-12-10 01:31:47+00:00,,DOHMH,Department of Health and Mental Hygiene,Rodent,Mouse Sighting,BRONX,In Progress,Rodent Mouse Sighting
+71418722,2026-12-10 01:31:45+00:00,2026-12-10 01:48:32+00:00,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,QUEENS,Closed,Noise - Vehicle Car/Truck Horn
+71419648,2026-12-10 01:31:40+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BROOKLYN,In Progress,Noise - Residential Banging/Pounding
+71416222,2026-12-10 01:31:36+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,QUEENS,In Progress,Heat/Hot Water Apartment Only
+71420607,2026-12-10 01:31:19+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BROOKLYN,In Progress,Heat/Hot Water Entire Building
+71417255,2026-12-10 01:30:42+00:00,2026-12-10 01:48:43+00:00,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,QUEENS,Closed,Noise - Vehicle Car/Truck Horn
+71413629,2026-12-10 01:30:38+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,BRONX,In Progress,Illegal Parking Blocked Hydrant
+71421777,2026-12-10 01:30:31+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,STATEN ISLAND,In Progress,Noise - Residential Banging/Pounding
+71421807,2026-12-10 01:30:05+00:00,2026-12-10 01:52:18+00:00,NYPD,New York City Police Department,Noise - Commercial,Banging/Pounding,MANHATTAN,Closed,Noise - Commercial Banging/Pounding
+71419190,2026-12-10 01:29:49+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,BRONX,In Progress,Heat/Hot Water Apartment Only
+71417290,2026-12-10 01:28:58+00:00,2026-12-10 01:48:51+00:00,NYPD,New York City Police Department,Noise - Commercial,Banging/Pounding,MANHATTAN,Closed,Noise - Commercial Banging/Pounding
+71417688,2026-12-10 01:28:42+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,QUEENS,In Progress,Heat/Hot Water Apartment Only
+71422745,2026-12-10 01:28:41+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BRONX,In Progress,Noise - Residential Banging/Pounding
+71424331,2026-12-10 01:28:38+00:00,2026-12-10 01:58:22+00:00,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,BRONX,Closed,Noise - Commercial Loud Music/Party
+71416639,2026-12-10 01:28:22+00:00,,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,BRONX,In Progress,Illegal Parking Parking Permit Improper Use
+71424272,2026-12-10 01:28:05+00:00,,DEP,Department of Environmental Protection,Noise,Construction,MANHATTAN,In Progress,Noise Construction
+71423465,2026-12-10 01:27:43+00:00,2026-12-10 01:55:26+00:00,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,MANHATTAN,Closed,Noise - Residential Banging/Pounding
+71423188,2026-12-10 01:27:42+00:00,,DHS,Department of Homeless Services,Homeless Person Assistance,Chronic,MANHATTAN,In Progress,Homeless Person Assistance Chronic
+71417254,2026-12-10 01:27:04+00:00,2026-12-10 01:48:32+00:00,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Horn,QUEENS,Closed,Noise - Vehicle Car/Truck Horn
+71423309,2026-12-10 01:26:19+00:00,2026-12-10 01:58:37+00:00,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,QUEENS,Closed,Illegal Parking Posted Parking Sign Violation
+71418227,2026-12-10 01:25:11+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,BRONX,In Progress,Noise - Residential Loud Music/Party
+71424898,2026-12-10 01:24:57+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,QUEENS,In Progress,Noise - Residential Loud Music/Party
+71419551,2026-12-10 01:24:44+00:00,,DEP,Department of Environmental Protection,Noise,Jackhammer,MANHATTAN,In Progress,Noise Jackhammer
+71419751,2026-12-10 01:24:39+00:00,,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,BROOKLYN,In Progress,Noise - Street/Sidewalk Loud Music/Party
+71424953,2026-12-10 01:23:45+00:00,,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,QUEENS,In Progress,Noise - Commercial Loud Music/Party
+71424333,2026-12-10 01:23:44+00:00,2026-12-10 01:55:20+00:00,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,BRONX,Closed,Illegal Parking Posted Parking Sign Violation
+71418195,2026-12-10 01:23:42+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BRONX,In Progress,Noise - Residential Banging/Pounding
+71416443,2026-12-10 01:23:13+00:00,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Pests,MANHATTAN,In Progress,Unsanitary Condition Pests
+71416795,2026-12-10 01:23:04+00:00,,NYPD,New York City Police Department,Animal-Abuse,Neglected,BROOKLYN,In Progress,Animal-Abuse Neglected
+71422744,2026-12-10 01:22:50+00:00,,NYPD,New York City Police Department,Non-Emergency Police Matter,Trespassing,BRONX,In Progress,Non-Emergency Police Matter Trespassing
+71423295,2026-12-10 01:21:15+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Talking,QUEENS,In Progress,Noise - Residential Loud Talking
+71424871,2026-12-10 01:21:00+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Television,QUEENS,In Progress,Noise - Residential Loud Television
+71413867,2026-12-10 01:20:27+00:00,2026-12-10 02:02:53+00:00,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,BROOKLYN,Closed,Noise - Commercial Loud Music/Party
+71415355,2026-12-10 01:19:58+00:00,,DOT,Department of Transportation,Street Condition,Defective Hardware,QUEENS,In Progress,Street Condition Defective Hardware
+71424550,2026-12-10 01:19:57+00:00,,NYPD,New York City Police Department,Animal-Abuse,Other (complaint details),BROOKLYN,In Progress,Animal-Abuse Other (complaint details)
+71417441,2026-12-10 01:19:42+00:00,,DSNY,Department of Sanitation,Dirty Condition,Trash,BROOKLYN,In Progress,Dirty Condition Trash
+71421778,2026-12-10 01:19:27+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,STATEN ISLAND,In Progress,Noise - Residential Banging/Pounding
+71421386,2026-12-10 01:19:05+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,BROOKLYN,In Progress,Noise - Residential Loud Music/Party
+71415860,2026-12-10 01:18:40+00:00,,DHS,Department of Homeless Services,Encampment,,QUEENS,In Progress,Encampment
+71414260,2026-12-10 01:18:02+00:00,2026-12-10 01:21:31+00:00,NYPD,New York City Police Department,Noise - Residential,Loud Talking,MANHATTAN,Closed,Noise - Residential Loud Talking
+71417311,2026-12-10 01:17:49+00:00,,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,MANHATTAN,In Progress,Noise - Street/Sidewalk Loud Music/Party
+71414135,2026-12-10 01:16:43+00:00,2026-12-10 01:58:50+00:00,NYPD,New York City Police Department,Illegal Parking,Blocked Sidewalk,QUEENS,Closed,Illegal Parking Blocked Sidewalk
+71424473,2026-12-10 01:16:27+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BROOKLYN,In Progress,Noise - Residential Banging/Pounding
+71422242,2026-12-10 01:16:14+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,MANHATTAN,In Progress,Heat/Hot Water Entire Building
+71417267,2026-12-10 01:15:33+00:00,,NYPD,New York City Police Department,Blocked Driveway,No Access,QUEENS,In Progress,Blocked Driveway No Access
+71413718,2026-12-10 01:15:26+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BROOKLYN,In Progress,Noise - Residential Banging/Pounding
+71424540,2026-12-10 01:15:22+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,BROOKLYN,In Progress,Illegal Parking Blocked Hydrant
+71415816,2026-12-10 01:15:02+00:00,,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,MANHATTAN,In Progress,Noise - Street/Sidewalk Loud Music/Party
+71415360,2026-12-10 01:14:53+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,BROOKLYN,In Progress,Illegal Parking Blocked Hydrant
+71418798,2026-12-10 01:14:43+00:00,2026-12-10 01:28:09+00:00,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,MANHATTAN,Closed,Noise - Residential Banging/Pounding
+71416974,2026-12-10 01:14:38+00:00,,DCWP,Department of Consumer and Worker Protection,Consumer Complaint,Used Goods Dealer,MANHATTAN,In Progress,Consumer Complaint Used Goods Dealer
+71419995,2026-12-10 01:14:23+00:00,,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,MANHATTAN,In Progress,Homeless Person Assistance Non-Chronic
+71418791,2026-12-10 01:13:50+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,MANHATTAN,In Progress,Noise - Residential Banging/Pounding
+71423278,2026-12-10 01:13:41+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,QUEENS,In Progress,Illegal Parking Blocked Hydrant
+71418147,2026-12-10 01:12:44+00:00,,DEP,Department of Environmental Protection,Noise,Alarm,BROOKLYN,In Progress,Noise Alarm
+71414253,2026-12-10 01:12:20+00:00,2026-12-10 01:38:23+00:00,NYPD,New York City Police Department,Noise - Vehicle,Engine Idling,STATEN ISLAND,Closed,Noise - Vehicle Engine Idling
+71420081,2026-12-10 01:12:05+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,QUEENS,In Progress,Illegal Parking Blocked Hydrant
+71419997,2026-12-10 01:10:48+00:00,,DHS,Department of Homeless Services,Homeless Person Assistance,Non-Chronic,MANHATTAN,In Progress,Homeless Person Assistance Non-Chronic
+71415938,2026-12-10 01:10:22+00:00,,DSNY,Department of Sanitation,Dirty Condition,Trash,MANHATTAN,In Progress,Dirty Condition Trash
+71418629,2026-12-10 01:10:19+00:00,2026-12-10 01:38:14+00:00,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Music,QUEENS,Closed,Noise - Vehicle Car/Truck Music
+71420271,2026-12-10 01:09:47+00:00,2026-12-10 01:58:21+00:00,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,MANHATTAN,Closed,Noise - Residential Loud Music/Party
+71420264,2026-12-10 01:09:46+00:00,2026-12-10 01:41:34+00:00,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,MANHATTAN,Closed,Noise - Street/Sidewalk Loud Talking
+71418183,2026-12-10 01:09:28+00:00,2026-12-10 01:58:21+00:00,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,BRONX,Closed,Noise - Commercial Loud Music/Party
+71421624,2026-12-10 01:08:54+00:00,2026-12-10 01:12:26+00:00,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,BRONX,Closed,Noise - Residential Loud Music/Party
+71417286,2026-12-10 01:08:29+00:00,2026-12-10 01:45:13+00:00,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,STATEN ISLAND,Closed,Illegal Parking Commercial Overnight Parking
+71415764,2026-12-10 01:07:49+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,QUEENS,In Progress,Illegal Parking Blocked Hydrant
+71415452,2026-12-10 01:06:47+00:00,2026-12-10 01:35:09+00:00,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,BROOKLYN,Closed,Noise - Residential Loud Music/Party
+71417337,2026-12-10 01:05:19+00:00,,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Talking,BRONX,In Progress,Noise - Street/Sidewalk Loud Talking
+71420771,2026-12-10 01:05:03+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,QUEENS,In Progress,Heat/Hot Water Entire Building
+71413364,2026-12-10 01:05:03+00:00,,HPD,Department of Housing Preservation and Development,Unsanitary Condition,Mold,QUEENS,In Progress,Unsanitary Condition Mold
+71422297,2026-12-10 01:05:00+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,BRONX,In Progress,Heat/Hot Water Apartment Only
+71423016,2026-12-10 01:04:50+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Talking,BROOKLYN,In Progress,Noise - Residential Loud Talking
+71415512,2026-12-10 01:04:06+00:00,,DCWP,Department of Consumer and Worker Protection,Consumer Complaint,Tow Truck Company,QUEENS,In Progress,Consumer Complaint Tow Truck Company
+71420658,2026-12-10 01:04:02+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BROOKLYN,In Progress,Heat/Hot Water Entire Building
+71414351,2026-12-10 01:03:55+00:00,,DSNY,Department of Sanitation,Street Sweeping Complaint,Street Not Swept,BRONX,In Progress,Street Sweeping Complaint Street Not Swept
+71424455,2026-12-10 01:03:37+00:00,,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,BROOKLYN,In Progress,Illegal Parking Commercial Overnight Parking
+71415760,2026-12-10 01:03:08+00:00,2026-12-10 01:38:16+00:00,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,QUEENS,Closed,Illegal Parking Blocked Hydrant
+71419178,2026-12-10 01:03:07+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,BRONX,In Progress,Heat/Hot Water Apartment Only
+71423175,2026-12-10 01:02:14+00:00,,DOHMH,Department of Health and Mental Hygiene,Indoor Sewage,Sewage Leak,QUEENS,In Progress,Indoor Sewage Sewage Leak
+71415792,2026-12-10 01:01:59+00:00,2026-12-10 01:28:10+00:00,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,STATEN ISLAND,Closed,Illegal Parking Posted Parking Sign Violation
+71422638,2026-12-10 01:01:53+00:00,,DEP,Department of Environmental Protection,Lead,Lead Kit,MANHATTAN,In Progress,Lead Lead Kit
+71421174,2026-12-10 01:01:42+00:00,,NYPD,New York City Police Department,Blocked Driveway,No Access,BRONX,In Progress,Blocked Driveway No Access
+71424353,2026-12-10 01:00:52+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,BRONX,In Progress,Noise - Residential Loud Music/Party
+71424354,2026-12-10 01:00:35+00:00,,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,BRONX,In Progress,Illegal Parking Commercial Overnight Parking
+71416598,2026-12-10 01:00:08+00:00,,DEP,Department of Environmental Protection,Noise,Construction,MANHATTAN,In Progress,Noise Construction
+71423034,2026-12-10 00:59:52+00:00,2026-12-10 01:07:19+00:00,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,MANHATTAN,Closed,Noise - Residential Loud Music/Party
+71420270,2026-12-10 00:59:38+00:00,,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,MANHATTAN,In Progress,Illegal Parking Blocked Hydrant
+71422890,2026-12-10 00:59:32+00:00,2026-12-10 01:05:03+00:00,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,BROOKLYN,Closed,Noise - Residential Loud Music/Party
+71413860,2026-12-10 00:59:15+00:00,2026-12-10 01:15:28+00:00,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,MANHATTAN,Closed,Noise - Commercial Loud Music/Party
+71422252,2026-12-10 00:59:11+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,BROOKLYN,In Progress,Heat/Hot Water Apartment Only
+71414775,2026-12-10 00:59:08+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BRONX,In Progress,Heat/Hot Water Entire Building
+71419577,2026-12-10 00:59:01+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BRONX,In Progress,Noise - Residential Banging/Pounding
+71425076,2026-12-10 00:59:00+00:00,,DSNY,Department of Sanitation,Street Sweeping Complaint,Street Not Swept,BRONX,In Progress,Street Sweeping Complaint Street Not Swept
+71421422,2026-12-10 00:58:50+00:00,2026-12-10 01:12:26+00:00,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,BROOKLYN,Closed,Noise - Commercial Loud Music/Party
+71424642,2026-12-10 00:58:35+00:00,,TLC,Taxi and Limousine Commission,Lost Property,Electronics/Phones,MANHATTAN,In Progress,Lost Property Electronics/Phones
+71420633,2026-12-10 00:58:33+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BRONX,In Progress,Heat/Hot Water Entire Building
+71415703,2026-12-10 00:58:16+00:00,2026-12-10 01:48:30+00:00,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,QUEENS,Closed,Noise - Street/Sidewalk Loud Music/Party
+71419554,2026-12-10 00:58:16+00:00,,DEP,Department of Environmental Protection,Noise,Alarm,BRONX,In Progress,Noise Alarm
+71413070,2026-12-10 00:57:25+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,STATEN ISLAND,In Progress,Heat/Hot Water Entire Building
+71415998,2026-12-10 00:57:00+00:00,,DOT,Department of Transportation,Traffic Signal Condition,Controller,STATEN ISLAND,Open,Traffic Signal Condition Controller
+71418142,2026-12-10 00:56:18+00:00,,DEP,Department of Environmental Protection,Noise,Jackhammer,BROOKLYN,In Progress,Noise Jackhammer
+71424610,2026-12-10 00:56:00+00:00,2026-12-10 01:07:51+00:00,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,BROOKLYN,Closed,Noise - Residential Loud Music/Party
+71415631,2026-12-10 00:55:23+00:00,2026-12-10 01:06:03+00:00,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,BRONX,Closed,Illegal Parking Parking Permit Improper Use
+71415690,2026-12-10 00:55:18+00:00,2026-12-10 01:35:08+00:00,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,QUEENS,Closed,Illegal Parking Blocked Hydrant
+71416207,2026-12-10 00:55:08+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Apartment Only,QUEENS,In Progress,Heat/Hot Water Apartment Only
+71414013,2026-12-10 00:54:52+00:00,,DOHMH,Department of Health and Mental Hygiene,Indoor Sewage,Sewage Leak,QUEENS,In Progress,Indoor Sewage Sewage Leak
+71413090,2026-12-10 00:54:50+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,MANHATTAN,In Progress,Heat/Hot Water Entire Building
+71422956,2026-12-10 00:54:49+00:00,,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,BROOKLYN,In Progress,Noise - Street/Sidewalk Loud Music/Party
+71424385,2026-12-10 00:54:46+00:00,2026-12-10 01:08:43+00:00,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BRONX,Closed,Noise - Residential Banging/Pounding
+71416946,2026-12-10 00:54:46+00:00,,TLC,Taxi and Limousine Commission,Lost Property,Electronics/Phones,MANHATTAN,In Progress,Lost Property Electronics/Phones
+71423446,2026-12-10 00:54:25+00:00,,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,MANHATTAN,In Progress,Noise - Commercial Loud Music/Party
+71416753,2026-12-10 00:54:11+00:00,2026-12-10 01:09:09+00:00,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BROOKLYN,Closed,Noise - Residential Banging/Pounding
+71420654,2026-12-10 00:53:41+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BRONX,In Progress,Heat/Hot Water Entire Building
+71423304,2026-12-10 00:53:41+00:00,2026-12-10 01:31:53+00:00,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,QUEENS,Closed,Noise - Street/Sidewalk Loud Music/Party
+71414663,2026-12-10 00:53:34+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,MANHATTAN,In Progress,Heat/Hot Water Entire Building
+71421269,2026-12-10 00:52:26+00:00,2026-12-10 01:18:30+00:00,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BROOKLYN,Closed,Noise - Residential Banging/Pounding
+71423042,2026-12-10 00:52:02+00:00,2026-12-10 01:07:17+00:00,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,BROOKLYN,Closed,Noise - Residential Loud Music/Party
+71414172,2026-12-10 00:51:18+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,QUEENS,In Progress,Noise - Residential Loud Music/Party
+71413546,2026-12-10 00:51:05+00:00,,DEP,Department of Environmental Protection,Noise,Manufacturing Business/Plant,BROOKLYN,In Progress,Noise Manufacturing Business/Plant
+71413498,2026-12-10 00:51:00+00:00,,DEP,Department of Environmental Protection,Lead,Lead Kit,QUEENS,In Progress,Lead Lead Kit
+71418413,2026-12-10 00:50:50+00:00,2026-12-10 00:59:21+00:00,NYPD,New York City Police Department,Noise - Commercial,Loud Music/Party,MANHATTAN,Closed,Noise - Commercial Loud Music/Party
+71421268,2026-12-10 00:50:36+00:00,2026-12-10 01:05:03+00:00,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BROOKLYN,Closed,Noise - Residential Banging/Pounding
+71415829,2026-12-10 00:50:27+00:00,2026-12-10 01:48:29+00:00,NYPD,New York City Police Department,Illegal Parking,Posted Parking Sign Violation,MANHATTAN,Closed,Illegal Parking Posted Parking Sign Violation
+71413663,2026-12-10 00:50:22+00:00,2026-12-10 01:52:19+00:00,NYPD,New York City Police Department,Illegal Parking,Blocked Hydrant,BROOKLYN,Closed,Illegal Parking Blocked Hydrant
+71423771,2026-12-10 00:49:24+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BRONX,In Progress,Heat/Hot Water Entire Building
+71419125,2026-12-10 00:49:24+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BROOKLYN,In Progress,Heat/Hot Water Entire Building
+71424986,2026-12-10 00:49:23+00:00,2026-12-10 01:05:03+00:00,NYPD,New York City Police Department,Noise - Residential,Loud Television,MANHATTAN,Closed,Noise - Residential Loud Television
+71425033,2026-12-10 00:49:20+00:00,2026-12-10 01:00:23+00:00,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,BRONX,Closed,Illegal Parking Commercial Overnight Parking
+71423172,2026-12-10 00:49:12+00:00,,DOHMH,Department of Health and Mental Hygiene,Indoor Air Quality,Chemical Vapors/Gases/Odors,MANHATTAN,In Progress,Indoor Air Quality Chemical Vapors/Gases/Odors
+71413111,2026-12-10 00:49:09+00:00,,HPD,Department of Housing Preservation and Development,Heat/Hot Water,Entire Building,BROOKLYN,In Progress,Heat/Hot Water Entire Building
+71413763,2026-12-10 00:48:59+00:00,,NYPD,New York City Police Department,Noise - Street/Sidewalk,Loud Music/Party,BROOKLYN,In Progress,Noise - Street/Sidewalk Loud Music/Party
+71422973,2026-12-10 00:48:29+00:00,2026-12-10 01:12:31+00:00,NYPD,New York City Police Department,Animal-Abuse,No Shelter,BROOKLYN,Closed,Animal-Abuse No Shelter
+71418130,2026-12-10 00:48:12+00:00,,DEP,Department of Environmental Protection,Noise,Construction,MANHATTAN,In Progress,Noise Construction
+71424548,2026-12-10 00:47:44+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BROOKLYN,In Progress,Noise - Residential Banging/Pounding
+71421331,2026-12-10 00:47:38+00:00,,NYPD,New York City Police Department,Panhandling,,BROOKLYN,In Progress,Panhandling
+71421448,2026-12-10 00:47:07+00:00,,TLC,Taxi and Limousine Commission,Taxi Complaint,Driver Complaint - Passenger,QUEENS,In Progress,Taxi Complaint Driver Complaint - Passenger
+71416670,2026-12-10 00:46:22+00:00,,NYPD,New York City Police Department,Noise - Residential,Banging/Pounding,BRONX,In Progress,Noise - Residential Banging/Pounding
+71415750,2026-12-10 00:46:09+00:00,,NYPD,New York City Police Department,Illegal Parking,Commercial Overnight Parking,QUEENS,In Progress,Illegal Parking Commercial Overnight Parking
+71422679,2026-12-10 00:46:00+00:00,,DEP,Department of Environmental Protection,Noise,Manufacturing Business/Plant,BROOKLYN,In Progress,Noise Manufacturing Business/Plant
+71418312,2026-12-10 00:45:40+00:00,,NYPD,New York City Police Department,Illegal Parking,Parking Permit Improper Use,BROOKLYN,In Progress,Illegal Parking Parking Permit Improper Use
+71415428,2026-12-10 00:45:39+00:00,2026-12-10 00:56:19+00:00,NYPD,New York City Police Department,Noise - Vehicle,Car/Truck Music,BROOKLYN,Closed,Noise - Vehicle Car/Truck Music
+71414301,2026-12-10 00:45:09+00:00,,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,MANHATTAN,In Progress,Noise - Residential Loud Music/Party
+71421415,2026-12-10 00:44:32+00:00,2026-12-10 01:07:10+00:00,NYPD,New York City Police Department,Noise - Residential,Loud Music/Party,BROOKLYN,Closed,Noise - Residential Loud Music/Party
+71419868,2026-12-10 00:44:28+00:00,,DOHMH,Department of Health and Mental Hygiene,Food Establishment,Food Spoiled,BROOKLYN,In Progress,Food Establishment Food Spoiled
+71418234,2026-12-10 00:44:12+00:00,2026-12-10 01:05:03+00:00,NYPD,New York City Police Department,Illegal Parking,Double Parked Blocking Traffic,BRONX,Closed,Illegal Parking Double Parked Blocking Traffic
